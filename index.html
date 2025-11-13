@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Portfolio Generator</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- html2pdf for PDF download -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>Advanced Portfolio Generator</h1>
+    </header>
+
+    <main>
+        <section class="form-section">
+
+            <h2>Personal Information</h2>
+            <div class="form-group">
+                <input type="text" id="fullName" placeholder="Full Name">
+                <input type="email" id="email" placeholder="Email">
+                <input type="text" id="phone" placeholder="Phone">
+                <input type="file" id="profilePic" accept="image/*">
+            </div>
+
+            <h2>Objective</h2>
+            <div class="form-group">
+                <textarea id="objective" rows="3" placeholder="Write your objective..."></textarea>
+            </div>
+
+            <h2>Skills</h2>
+            <div class="form-group skill-input">
+                <input type="text" id="skillInput" placeholder="Skill Name">
+                <input type="number" id="skillLevel" placeholder="Proficiency %" min="0" max="100">
+                <button type="button" id="addSkillBtn">Add Skill</button>
+            </div>
+            <div id="skillsList" class="skills-list"></div>
+
+            <h2>Education</h2>
+            <div class="form-group education-input">
+                <input type="text" id="eduDegree" placeholder="Degree">
+                <input type="text" id="eduInstitution" placeholder="Institution">
+                <input type="text" id="eduYear" placeholder="Year">
+                <textarea id="eduDesc" rows="2" placeholder="Description"></textarea>
+                <button type="button" id="addEduBtn">Add Education</button>
+            </div>
+            <div id="educationList" class="education-list"></div>
+
+            <h2>Projects</h2>
+            <div class="form-group project-input">
+                <input type="text" id="projectTitle" placeholder="Project Title">
+                <input type="text" id="projectDesc" placeholder="Project Description">
+                <input type="text" id="projectLink" placeholder="Project Link">
+                <input type="file" id="projectThumbnail" accept="image/*">
+                <button type="button" id="addProjectBtn">Add Project</button>
+            </div>
+            <div id="projectsList" class="projects-list"></div>
+
+            <h2>Area of Interest</h2>
+            <input type="text" id="areaInterest" placeholder="e.g. Web Development, AI">
+
+            <h2>Hobbies</h2>
+            <input type="text" id="hobbies" placeholder="Separate by commas">
+
+            <h2>Languages</h2>
+            <input type="text" id="languages" placeholder="Separate by commas">
+
+            <h2>References</h2>
+            <textarea id="references" rows="3" placeholder="Provide references"></textarea>
+
+            <button id="generateBtn" class="btn">Generate Portfolio</button>
+            <button id="downloadBtn" class="btn btn-outline">Download as PDF</button>
+
+        </section>
+
+        <!-- Preview Section -->
+        <section class="preview-section">
+            <h2>Portfolio Preview</h2>
+            <div id="portfolioPreview" class="portfolio-preview">
+                <div class="profile-header">
+                    <img id="previewPic" src="https://source.unsplash.com/150x150/?portrait" alt="Profile">
+                    <h1 id="previewName">Your Name</h1>
+                    <p id="previewObjective">Objective goes here...</p>
+                </div>
+
+                <div>
+                    <h3>Skills</h3>
+                    <div id="previewSkills" class="preview-skills"></div>
+                </div>
+
+                <div>
+                    <h3>Education</h3>
+                    <div id="previewEducation"></div>
+                </div>
+
+                <div>
+                    <h3>Projects</h3>
+                    <div id="previewProjects" class="project-cards"></div>
+                </div>
+
+                <div>
+                    <h3>Area of Interest</h3>
+                    <p id="previewInterest"></p>
+                </div>
+
+                <div>
+                    <h3>Hobbies</h3>
+                    <p id="previewHobbies"></p>
+                </div>
+
+                <div>
+                    <h3>Languages</h3>
+                    <p id="previewLanguages"></p>
+                </div>
+
+                <div>
+                    <h3>References</h3>
+                    <p id="previewReferences"></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

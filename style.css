@@ -1,0 +1,258 @@
+/* GENERAL RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    background: #f0f4f8;
+    color: #333;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    background: #0078D4;
+    color: #fff;
+    padding: 1.5rem 0;
+    font-size: 1.8rem;
+    font-weight: bold;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* MAIN LAYOUT */
+main {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    padding: 2rem;
+    justify-content: center;
+}
+
+/* FORM SECTION */
+.form-section {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    flex: 1;
+    animation: fadeInUp 1s ease;
+}
+
+.form-section h2 {
+    color: #0078D4;
+    margin-bottom: 0.5rem;
+    text-align: center;
+    font-size: 1.3rem;
+}
+
+.form-group,
+.education-input,
+.project-input,
+.skill-input {
+    margin-bottom: 1rem;
+}
+
+.form-group input,
+.form-group textarea,
+.education-input input,
+.education-input textarea,
+.project-input input {
+    width: 100%;
+    padding: 0.6rem 1rem;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #0078D4;
+    box-shadow: 0 0 8px rgba(0, 120, 212, 0.3);
+}
+
+.btn {
+    background: linear-gradient(90deg, #0078D4, #00bfff);
+    color: #fff;
+    border: none;
+    padding: 0.7rem 1rem;
+    border-radius: 10px;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 0.5rem;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    background: linear-gradient(90deg, #005ea2, #0099cc);
+}
+
+.btn-outline {
+    background: #fff;
+    border: 2px solid #0078D4;
+    color: #0078D4;
+}
+
+.btn-outline:hover {
+    background: linear-gradient(90deg, #0078D4, #00bfff);
+    color: #fff;
+}
+
+/* Skills */
+.skills-list span {
+    display: inline-block;
+    margin: 0.3rem 0.2rem;
+    padding: 0.3rem 0.6rem;
+    border-radius: 8px;
+    background: #e0f7ff;
+    color: #0078D4;
+    font-weight: 500;
+}
+
+/* PREVIEW SECTION */
+.preview-section {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    max-width: 700px;
+    flex: 1;
+    animation: fadeInUp 1s ease;
+}
+
+.preview-section h2 {
+    color: #0078D4;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+/* PROFILE HEADER */
+.profile-header {
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.profile-header img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #0078D4;
+    margin-bottom: 0.5rem;
+    transition: transform 0.3s;
+}
+
+.profile-header img:hover {
+    transform: scale(1.1);
+}
+
+.profile-header h1 {
+    font-size: 2rem;
+    color: #0078D4;
+    margin-bottom: 0.3rem;
+}
+
+.profile-header p {
+    font-style: italic;
+    color: #555;
+}
+
+/* SKILLS PROGRESS METERS */
+.preview-skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.preview-skills .skill-meter {
+    width: 100%;
+}
+
+.preview-skills .skill-meter label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 0.2rem;
+}
+
+.preview-skills .skill-meter meter {
+    width: 100%;
+    height: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* EDUCATION */
+.preview-section .education-card,
+.preview-section .project-card {
+    background: #e0f7ff;
+    padding: 0.7rem;
+    border-radius: 10px;
+    margin-bottom: 0.5rem;
+    transition: 0.3s;
+}
+
+.preview-section .education-card:hover,
+.preview-section .project-card:hover {
+    background: #b0e0ff;
+    transform: translateY(-2px);
+}
+
+/* PROJECTS CARDS */
+.project-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.project-card img {
+    width: 100%;
+    max-height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 0.3rem;
+}
+
+/* AREA OF INTEREST, HOBBIES, LANGUAGES, REFERENCES */
+.preview-section h3 {
+    margin-top: 1rem;
+    margin-bottom: 0.3rem;
+    color: #0078D4;
+}
+
+.preview-section p {
+    margin-bottom: 0.5rem;
+    color: #555;
+}
+
+/* ANIMATIONS */
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+@media screen and (max-width:768px) {
+    main {
+        flex-direction: column;
+    }
+
+    .project-cards {
+        flex-direction: column;
+    }
+}
